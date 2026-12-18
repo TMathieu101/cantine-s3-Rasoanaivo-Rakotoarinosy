@@ -16,6 +16,8 @@ Une ligne par tâche (ou par correction importante).
 |---|---|---|---|---|
 | 2026-12-18 13:30 |Clone du depot et mise en place des structures  | 9432bdd  | | |
 | 2026-12-18 13:50 |Verification de l'environnement de travail et Mise en route  | a4ade60  | | |
+| 2026-12-18 16:08 |T4 : jeu d'essai  | | N1-01| B : ca marche |
+| 2026-12-18 16:09 |T4 : jeu d'essai  | | N1-04| B : ca marche |
 
 
 ## Difficultés rencontrées
