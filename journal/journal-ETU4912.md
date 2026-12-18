@@ -16,12 +16,12 @@ Une ligne par tâche (ou par correction importante).
 |---|---|---|---|---|
 | 2026-12-18 13:45 | Clone du dépôt, `composer install`, `php bin/init-db.php` | a4ade60 | Page d'accueil affichée | Lecture du premier commit avec Anthony |
 | 2026-12-18 14:59 | T1 : Lecture de résultat, enregistrement avec montant 0, message de résultat | fd5a00d | | Lecture avec Anthony |
-| 2026-12-18 15:50 | T2 : R1 et R2 | | N1-01, N1-14 | |
-| | | | | |
+| 2026-12-18 15:50 | T2 : R1 et R2 | f0793cb | N1-01, N1-10, N1-14 | |
+| 2026-12-18 | T4 : Lecture du code de Anthony | f9aa142 | N1-16, N1-17, N1-18, N1-19 | Lecture et correction ensemble |
 
 ## Difficultés rencontrées
 
-(Un problème, la cause trouvée, la solution.)
+Conflit, et apparition de commits merge dans les logs, résolu par comparaison de code.
 
 ## Apprentissages
 
