@@ -53,7 +53,7 @@ final class Disponibilite
             $total = self::couvertsReserves($pdo, $date) + $couverts;
 
             if ($total > self::CAPACITE_PAR_JOUR) {
-                return "R4 : le $date, $total couverts dépasseraient la capacité de "
+                return "R4 : le  $date, $total couverts dépasseraient la capacité de "
                     . self::CAPACITE_PAR_JOUR . ' couverts par jour.';
             }
 

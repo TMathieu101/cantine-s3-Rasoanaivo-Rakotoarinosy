@@ -18,12 +18,17 @@ Une ligne par tâche (ou par correction importante).
 | 2026-12-18 13:50 |Verification de l'environnement de travail et Mise en route  | a4ade60  | | |
 | 2026-12-18 16:08 |T4 : jeu d'essai  | | N1-01| B : ca marche |
 | 2026-12-18 16:09 |T4 : jeu d'essai  | | N1-04| B : ca marche |
+| 2026-12-18 16:37 |T4 : jeu d'essai  | | N1-15| B : ca marche |
+| 2026-12-18 16:38 |T4 : jeu d'essai  | | N1-16| B : ca marche |
+| 2026-12-18 16:38 |T4 : jeu d'essai  | | N1-5| B : ca marche et affiche bien l'erreur |
 
 
 ## Difficultés rencontrées
 
 (Un problème, la cause trouvée, la solution.)
+On avait eu comme erreur le nombre de couvert reserve , la fonction couvertreserve a ete appeles dans index 
 
 ## Apprentissages
 
 (Deux ou trois phrases : une notion maintenant comprise, une erreur à ne plus faire.)
+Flight php , tout

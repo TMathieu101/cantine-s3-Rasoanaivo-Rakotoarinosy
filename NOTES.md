@@ -7,7 +7,7 @@
 | Étudiant A | RASOANAIVO Toni Mathieu| ETU | 4912|
 | Étudiant B | RAKOTOARINOSY Fanilomiarinjiva Robinson Sylvain Anthony| ETU |4941 |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/TMathieu101/exam-20261218
 
 ---
 
@@ -81,16 +81,16 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 ## Nos décisions
 
 (Écrivez ici les choix du binôme : où se trouve chaque règle, pourquoi, les difficultés.)
-
+    R3 et R4 dans Disponibilite et R1 et R2 dans index
 ---
 
 ## Réponses aux questions de réflexion
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. Le sujet nous a demande de faire le text libre et il y a toujours les verifications a faire dans les traitements
+2. disponibilite.php
+3. L'ordre de l'input et comme l'ordre des regles
 
 ### Niveau 2
 

@@ -74,6 +74,8 @@ Flight::route('POST /reserver', function () {
         $message = "R2 : La date de début doit être avant la date de fin et la durée max est de 5 jours.";
         $erreur = true;
     }
+
+
     if (Disponibilite::verifierDelai($date_reservation , $date_debut) != "ok") {
         $message = Disponibilite::verifierDelai($date_reservation , $date_debut);
         $erreur = true;
@@ -82,10 +84,7 @@ Flight::route('POST /reserver', function () {
         $message = Disponibilite::verifierDisponibilite($pdo , $date_debut, $date_fin , $couverts);
         $erreur = true;
     }
-    if(Disponibilite::couvertsReserves($pdo , $date_reservation)  != "ok") {
-        $message = Disponibilite::couvertsReserves($pdo , $date_reservation);
-        $erreur = true;
-    }
+
 
 
 
