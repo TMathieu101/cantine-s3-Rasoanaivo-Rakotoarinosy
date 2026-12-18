@@ -5,6 +5,7 @@ declare(strict_types=1);
 require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
+use App\Disponibilite;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
 
@@ -21,23 +22,6 @@ Flight::route('GET /', function () {
         'dateJour' => '2026-03-02',
     ]);
 });
-
-
-Flight::route('POST /reserver', function () {
-    $donnees = Flight::request()->data->getData();   // tableau : nom du champ => valeur
-    $client = $donnees['client'] ?? '';              // '' si le champ est absent
-
-    // ... contrôles, enregistrement ...
-
-    Flight::render('accueil', [
-        // mêmes clés que dans la route GET / : reservations, menus, message, type, saisie, dateJour
-    ]);
-});
-
-Flight::route('POST /annuler/@id', function (string $id) {
-    // $id vient de l'adresse : /annuler/6 donne '6'
-});
-
 
 // Vos routes sont à ajouter ici, avant Flight::start() (voir ENONCE.md).
 Flight::route('POST /reserver', function () {
@@ -90,6 +74,23 @@ Flight::route('POST /reserver', function () {
         $message = "R2 : La date de début doit être avant la date de fin et la durée max est de 5 jours.";
         $erreur = true;
     }
+    if (Disponibilite::verifierDelai($date_reservation , $date_debut) != "ok") {
+        $message = Disponibilite::verifierDelai($date_reservation , $date_debut);
+        $erreur = true;
+    }
+    if(Disponibilite::verifierDisponibilite($pdo , $date_debut, $date_fin , $couverts)  != "ok") {
+        $message = Disponibilite::verifierDisponibilite($pdo , $date_debut, $date_fin , $couverts);
+        $erreur = true;
+    }
+    if(Disponibilite::couvertsReserves($pdo , $date_reservation)  != "ok") {
+        $message = Disponibilite::couvertsReserves($pdo , $date_reservation);
+        $erreur = true;
+    }
+
+
+
+
+
 
     // enregistrement
     $st = $pdo->prepare('INSERT INTO reservations(client, menu, couverts, date_debut, date_fin, montant, date_reservation) VALUES(:client, :menu, :couverts, :date_debut, :date_fin, :montant, :date_reservation)');

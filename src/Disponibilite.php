@@ -32,7 +32,7 @@ final class Disponibilite
                 . self::DELAI_MINIMUM_JOURS . ' jours après la date du jour.';
         }
 
-        return null;
+        return "ok";
     }
 
     /**
@@ -60,7 +60,7 @@ final class Disponibilite
             $jour->modify('+1 day');
         }
 
-        return null;
+        return "ok";
     }
 
     /**
