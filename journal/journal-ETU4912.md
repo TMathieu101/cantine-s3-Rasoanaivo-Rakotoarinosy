@@ -14,8 +14,9 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 2026-12-18 13:45 | Clone du dépôt, `composer install`, `php bin/init-db.php` | a4ade60 | Page d'accueil affcihée | Lecture du premier commit avec Anthony |
-| 2026-12-18 14:59 | T1 : Lecture de résultat, enregistrement avec montant 0, message de résultat | | | |
+| 2026-12-18 13:45 | Clone du dépôt, `composer install`, `php bin/init-db.php` | a4ade60 | Page d'accueil affichée | Lecture du premier commit avec Anthony |
+| 2026-12-18 14:59 | T1 : Lecture de résultat, enregistrement avec montant 0, message de résultat | fd5a00d | | Lecture avec Anthony |
+| 2026-12-18 15:50 | T2 : R1 et R2 | | N1-01, N1-14 | |
 | | | | | |
 
 ## Difficultés rencontrées
