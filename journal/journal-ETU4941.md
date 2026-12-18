@@ -14,9 +14,9 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| | | | | |
-| | | | | |
-| | | | | |
+| 2026-12-18 13:30 |Clone du depot et mise en place des structures  | 9432bdd  | | |
+| 2026-12-18 13:50 |Verification de l'environnement de travail et Mise en route  | a4ade60  | | |
+
 
 ## Difficultés rencontrées
 

@@ -17,7 +17,7 @@ CREATE TABLE reservations (
     date_fin         TEXT    NOT NULL,
     montant          INTEGER NOT NULL,   -- montant à payer, en Ariary
     statut           TEXT    NOT NULL DEFAULT 'confirmee'
-                     CHECK (statut IN ('confirmee', 'annulee')),
+                CHECK (statut IN ('confirmee', 'annulee')),
     date_reservation TEXT    NOT NULL,   -- date du jour au moment de la réservation
     date_annulation  TEXT,               -- vide tant que la réservation n'est pas annulée
     remboursement    INTEGER NOT NULL DEFAULT 0

@@ -13,10 +13,10 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
+| 1 |2026-12-18 | Claude.ai | Comment on peut on faire R3 et R4 , pas de code complet  | gardee parceque ce sont des conseils | | 
 | 2 | | | | | | |
 
 ## Bilan personnel
 
 - Une réponse de l'IA que j'ai trouvée fausse ou incomplète, et comment je l'ai vu :
-- Une partie de mon code que je sais expliquer sans l'aide de l'IA :
+- Une partie de mon code que je sais expliquer sans l'aide de l'IA : 

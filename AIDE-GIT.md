@@ -136,11 +136,7 @@ git push
 Vous avez modifié, l'un et l'autre, les mêmes lignes d'un même fichier. Git écrit dans le fichier :
 
 ```
-<<<<<<< HEAD
-votre version
-=======
 la version de votre binôme
->>>>>>> a3f9c21
 ```
 
 1. Ouvrez le fichier, **parlez avec votre binôme** et décidez quelle version garder (ou gardez les deux).
