@@ -4,8 +4,8 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | RASOANAIVO Toni Mathieu| ETU | 4912|
+| Étudiant B | RAKOTOARINOSY Fanilomiarinjiva Robinson Sylvain Anthony| ETU |4941 |
 
 Adresse du dépôt public : 
 

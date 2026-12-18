@@ -2,11 +2,11 @@
 
 > Copiez ce fichier dans `journal/` sous le nom `journal-ETU<numéro>.md` (avec votre numéro d'étudiant), puis remplissez-le au fil du travail.
 
-- **Nom et prénom** : 
-- **Numéro d'étudiant** : ETU
-- **Rôle dans le binôme** : A ou B
-- **Dépôt** : 
-- **Binôme** : 
+- **Nom et prénom** : RASOANAIVO Toni Mathieu
+- **Numéro d'étudiant** : ETU4912
+- **Rôle dans le binôme** : A
+- **Dépôt** : https://github.com/TMathieu101/exam-20261218
+- **Binôme** : RAKOTOARINOSY Fanilomiarinjiva Robinson Sylvain Anthony (ETU4941)
 
 ## Journal des tâches
 
